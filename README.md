@@ -34,7 +34,7 @@ flowchart TD
     H -->|Yes| J[Text Output]
 ```
 
-<!-- Add your text-generation screenshot here: ![Text Generation](assets/img1.png) -->
+![Text Generation](assets/img1.webp)
 
 ## Inference Optimization
 
@@ -45,13 +45,13 @@ The engine supports two decoding modes:
 
 The notebook compares time to first token, total generation latency, tokens per second and KV cache memory under controlled inference settings.
 
-<!-- Add your benchmark screenshot here: ![Benchmark Results](assets/img2.png) -->
+![Benchmark Results](assets/img2.webp)
 
 ## Correctness Testing
 
 The notebook includes checks for pretrained logit parity, causal masking, cached versus uncached decoding, left-padded batch generation and EOS handling.
 
-<!-- Add your test results here: ![Correctness Tests](assets/img3.png) -->
+![Correctness Tests](assets/img3.webp)
 
 ## Tech Stack
 
